@@ -63,9 +63,3 @@ public class Astronaut {
         }
     }
 }
-
-
-
-
-
-
