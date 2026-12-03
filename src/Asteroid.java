@@ -39,8 +39,24 @@ public class Asteroid {
 
     //The move method.  Everytime this is run (or "called") the hero's x position and y position change by dx and dy
     public void move(int pdx, int pdy) {
+        wrap();
         xpos = xpos + dx*pdx;
         ypos = ypos + dy*pdy;
         hitbox = new Rectangle(xpos, ypos, width, height);
+    }
+
+    public void wrap(){
+        if(xpos<0){
+            xpos=1000;
+        }
+        if(xpos>1000){
+            xpos=0;
+        }
+        if(ypos<0){
+            ypos=700;
+        }
+        if(ypos>700){
+            ypos=0;
+        }
     }
 }
